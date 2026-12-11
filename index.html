@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KINEMA — Aprender física desde el movimiento</title>
+  <meta name="description" content="KINEMA es un sistema físico-digital de interacción tangible que acompaña al docente de Física de 2° medio.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-kinema.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="nav__logo" aria-label="KINEMA, inicio">
+        <img src="assets/img/logo-kinema.svg" alt="KINEMA">
+      </a>
+      <nav class="nav__links">
+        <a href="#problema">El problema</a>
+        <a href="#propuesta">Propuesta</a>
+        <a href="#sistema">El sistema</a>
+        <a href="#clase">En la clase</a>
+        <a href="#validacion">Validación</a>
+        <a href="#futuro">Proyección</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <img class="hero__bg" src="assets/img/banner.jpg" alt="Móvil experimental de KINEMA frente a un notebook con la plataforma docente">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="overline overline--light">Proyecto de título · Interacción Digital · UDD</p>
+          <h1 class="hero__title">Aprender física desde el movimiento.</h1>
+          <p class="hero__text">KINEMA es un sistema físico-digital de interacción tangible que acompaña al docente de Física de 2° medio. <br>Los estudiantes experimentan con un móvil real, ven sus datos al instante y llegan a la fórmula desde lo que observaron.</p>
+          <div>
+            <a href="#sistema" class="btn btn--outlined btn--lg">Conoce el sistema</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEMA -->
+    <section id="problema" class="section">
+      <div class="container stack">
+        <div class="section__head">
+          <p class="overline">Problema</p>
+          <h2 class="section__title">La física se vuelve fórmula antes de ser fenómeno.</h2>
+          <p class="section__lead">En 2° medio el currículum introduce la mecánica clásica: movimiento, fuerza y energía. Son conceptos con variables invisibles a simple vista que se enseñan, sobre todo, con pizarra y dictado. Para una generación acostumbrada a lo visual e interactivo, el resultado suele ser memorizar sin comprender. La brecha es mayor en los liceos con menos recursos.</p>
+        </div>
+        <div class="grid grid--4">
+          <div class="stat stat--dark">
+            <p class="stat__number">444</p>
+            <p class="stat__text">puntos de Chile en ciencias en PISA 2022, frente a 485 del promedio OCDE. Casi sin cambios desde 2006.</p>
+          </div>
+          <div class="stat stat--dark">
+            <p class="stat__number">2%</p>
+            <p class="stat__text">de los estudiantes chilenos alcanza los niveles más altos en ciencias. En la OCDE, el 7%.</p>
+          </div>
+          <div class="stat stat--dark">
+            <p class="stat__number">90,2%</p>
+            <p class="stat__text">de los estudiantes encuestados dice que la pizarra es el método principal en sus clases de física.</p>
+          </div>
+          <div class="stat stat--dark">
+            <p class="stat__number">47,5%</p>
+            <p class="stat__text">nunca ha usado un simulador, aunque el 88,6% se siente cómodo aprendiendo con herramientas interactivas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROPUESTA -->
+    <section id="propuesta" class="section section--canvas">
+      <div class="container stack">
+        <div class="section__head">
+          <p class="overline">Propuesta</p>
+          <h2 class="section__title">Primero el fenómeno. Después la fórmula.</h2>
+          <p class="section__lead">KINEMA parte del experimento clásico del carrito, que los docentes ya conocen, y le suma sensores, un dispositivo por grupo y una plataforma para el profesor. Cada acción física de los estudiantes se traduce de inmediato en un dato que pueden observar y analizar.</p>
+        </div>
+        <div class="grid grid--3">
+          <div class="card">
+            <h3 class="card__title">Experimentar antes de formalizar</h3>
+            <p class="card__text">Los estudiantes predicen, prueban, analizan y concluyen a partir de su propia experiencia, antes de enfrentarse a la fórmula.</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">Aprender en colaboración</h3>
+            <p class="card__text">La actividad se hace en grupos de cuatro, aprovechando la ayuda espontánea entre compañeros que se observó en las clases.</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">Fortalecer la mediación docente</h3>
+            <p class="card__text">El profesor ve el avance de cada grupo y decide dónde y cómo intervenir. KINEMA no reemplaza al docente: le da más información para acompañar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SISTEMA -->
+    <section id="sistema" class="section">
+      <div class="container stack">
+        <div class="section__head section__head--wide">
+          <h2 class="section__title">EL SISTEMA</h2>
+          <p class="section__lead">El móvil registra el movimiento, el dispositivo lo muestra al grupo y la plataforma reúne lo que ocurre en toda la sala.</p>
+        </div>
+        <div class="grid grid--3-wide">
+          <article class="piece">
+            <h3 class="piece__title">Móvil experimental</h3>
+            <img class="piece__img" style="object-position: 50% 62%" src="assets/img/movil.jpg" alt="Móvil experimental de KINEMA sobre una rampa con regla">
+            <p class="piece__text">Un carrito impreso en 3D, con ruedas con rodamientos, que recorre una rampa blanca. Un sensor infrarrojo detecta las marcas negras que ubican los estudiantes y mide el tiempo entre una y otra.</p>
+          </article>
+          <article class="piece">
+            <h3 class="piece__title">Dispositivo para grupos</h3>
+            <img class="piece__img" style="object-position: 50% 52%" src="assets/img/dispositivo.jpg" alt="Dispositivo para grupos de KINEMA con pantalla táctil">
+            <p class="piece__text">Una consola portátil con pantalla táctil que lleva al grupo por la actividad: registra predicciones, recibe las mediciones, calcula la velocidad y plantea preguntas. Se acopla al móvil para guardarse como una sola pieza.</p>
+          </article>
+          <article class="piece">
+            <h3 class="piece__title">Plataforma docente</h3>
+            <img class="piece__img" style="object-position: 50% 40%" src="assets/img/plataforma.jpg" alt="Plataforma docente de KINEMA en un notebook, con el seguimiento en vivo de los grupos">
+            <p class="piece__text">El profesor crea sus propias guías de preguntas, inicia la clase y sigue en vivo la etapa, el tiempo y los errores de cada grupo, con los que más necesitan apoyo destacados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EN LA CLASE -->
+    <section id="clase" class="section section--canvas">
+      <div class="container stack">
+        <div class="section__head">
+          <h2 class="section__title">EN LA CLASE</h2>
+          <p class="section__lead">La actividad sigue el modelo PPAC sobre el Movimiento Rectilíneo Uniforme (OA 9), el nudo que los docentes entrevistados identificaron como el más difícil.</p>
+        </div>
+        <ol class="grid grid--4 steps">
+          <li class="step step--1">
+            <h3 class="step__title">Predecir</h3>
+            <p class="step__text">El grupo elige qué cree que pasará con el movimiento del móvil.</p>
+          </li>
+          <li class="step step--2">
+            <h3 class="step__title">Probar</h3>
+            <p class="step__text">Hacen el experimento y el sistema registra tres mediciones de distancia y tiempo.</p>
+          </li>
+          <li class="step step--3">
+            <h3 class="step__title">Analizar</h3>
+            <p class="step__text">El dispositivo calcula la velocidad y plantea una pregunta para interpretarla.</p>
+          </li>
+          <li class="step step--4">
+            <h3 class="step__title">Concluir</h3>
+            <p class="step__text">Contrastan su predicción con los resultados y cierran con un resumen.</p>
+          </li>
+        </ol>
+        <div class="split">
+          <div class="split__media">
+            <img src="assets/img/sala.jpg" alt="Kit KINEMA, móvil y dispositivo acoplados, sobre una mesa en una sala de clases">
+          </div>
+          <div class="split__content">
+            <h3 class="split__title">Pensado para la sala real</h3>
+            <ul class="checklist">
+              <li>Funciona sin internet y sin computadores del colegio.</li>
+              <li>Se usa en la sala habitual, sobre las mesas o el suelo.</li>
+              <li>Un curso de 40 estudiantes organizado en grupos de 4.</li>
+              <li>El docente aprende a usarlo en menos de 30 minutos.</li>
+              <li>Montaje en unos 8 minutos y batería para una clase de 90.</li>
+              <li>Móvil y dispositivo se acoplan para guardarse como una sola pieza.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALIDACION -->
+    <section id="validacion" class="section section--brand">
+      <div class="container stack">
+        <div class="section__head section__head--wide">
+          <h2 class="section__title">PROBADO CON ESTUDIANTES Y EXPERTOS</h2>
+          <p class="section__lead">El prototipo se evaluó en usabilidad, experiencia de interacción y potencial para la mediación pedagógica, con cuatro estudiantes de 2° medio y cuatro expertos en educación, fabricación y tecnología.</p>
+        </div>
+        <div class="grid grid--4">
+          <div class="stat stat--light">
+            <p class="stat__number">80%</p>
+            <p class="stat__text">de las tareas completadas por los estudiantes sin ayuda.</p>
+          </div>
+          <div class="stat stat--light">
+            <p class="stat__number">3,9<span class="stat__unit"> / 4</span></p>
+            <p class="stat__text">en didáctica y mediación pedagógica en la evaluación experta, con nota máxima en rigor disciplinar, alineación curricular y rol docente.</p>
+          </div>
+          <div class="stat stat--light">
+            <p class="stat__number">8</p>
+            <p class="stat__text">participantes: cuatro estudiantes y cuatro expertos de Maker Campus UDD, Fundación Prometeo y Fundación Kodea.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECCION -->
+    <section id="futuro" class="section">
+      <div class="container stack">
+        <div class="section__head section__head--wide">
+          <h2 class="section__title">DE PROTOTIPO A LA SALA DE CLASES</h2>
+          <p class="section__lead">KINEMA se proyecta como un kit educativo con suscripción anual a la plataforma y un programa de donaciones para establecimientos públicos.</p>
+        </div>
+        <div class="grid grid--3">
+          <div class="card card--canvas">
+            <p class="card__date card__date--teal">2026 – 2027</p>
+            <h3 class="card__title">Investigación</h3>
+            <p class="card__text">Validar el prototipo en aula, completar el kit MRU y obtener el capital inicial.</p>
+          </div>
+          <div class="card card--canvas">
+            <p class="card__date card__date--blue">2027 – 2028</p>
+            <h3 class="card__title">Evaluación</h3>
+            <p class="card__text">Pilotos en tres colegios, medición del aprendizaje, primeras ventas e inicio de las donaciones.</p>
+          </div>
+          <div class="card card--canvas">
+            <p class="card__date card__date--navy">2029 – 2032</p>
+            <h3 class="card__title">Crecimiento</h3>
+            <p class="card__text">Llegar a colegios públicos y subvencionados de las regiones Metropolitana, Valparaíso y Biobío, y sumar el módulo de aceleración (MRUA).</p>
+          </div>
+        </div>
+        <p class="note">A futuro, el mismo sistema podría abordar fuerza y energía (OA 10, 11 y 12) e incluso otras asignaturas.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <img class="footer__logo" src="assets/img/logo-kinema-blanco.svg" alt="KINEMA">
+        <p class="footer__desc">Sistema físico-digital de interacción tangible para fortalecer la mediación docente y la comprensión de conceptos abstractos de Física en 2° medio.</p>
+      </div>
+      <div class="footer__col footer__credits">
+        <p class="footer__name">Javiera Cifra Peña</p>
+        <p>Proyecto para optar al título de Diseñador con mención en Interacción Digital, Facultad de Diseño, Universidad del Desarrollo.</p>
+        <p>Profesores guía: Darío Osorio Tillería y Osvaldo Zorzano Betancourt.</p>
+        <p>Santiago, diciembre de 2026.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
